@@ -6716,6 +6716,16 @@ entries:
     version: 0.1.0
   opus:
   - apiVersion: v2
+    appVersion: 1.5008.2
+    created: "2026-12-01T11:46:45.309655325Z"
+    description: A Helm chart for Opus
+    digest: 18197e6765f918c566e48090008698d9255b53b76a220a35b608b6dfb3d40d28
+    name: opus
+    type: application
+    urls:
+    - https://github.com/digital-rain-ai/helm-charts/releases/download/opus-0.27.27/opus-0.27.27.tgz
+    version: 0.27.27
+  - apiVersion: v2
     appVersion: 1.4997.2
     created: "2026-12-01T08:54:49.24926938Z"
     description: A Helm chart for Opus
@@ -15674,4 +15684,4 @@ entries:
     urls:
     - https://github.com/digital-rain-ai/helm-charts/releases/download/website-0.1.1/website-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-01T08:54:49.253935273Z"
+generated: "2026-12-01T11:46:45.314127885Z"
